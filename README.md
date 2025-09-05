@@ -1,5 +1,3 @@
-# PROJECT-AKHIR---SISTEM-TABUNGAN-OTOMATIS-DENGAN-AKSES-GANDA-PIN-DAN-RFID-BERBASIS-ARDUINO-UNO-
-KELOMPOK 
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
 #include <Keypad.h>
